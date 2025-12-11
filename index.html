@@ -5,56 +5,119 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CSS Selectors</title>
+    <title>Selectores CSS</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="https://kit.fontawesome.com/TU_KIT_DE_FONT_AWESOME.js" crossorigin="anonymous"></script> 
+    
 </head>
 
 <body>
-    <h1>CSS Selectors</h1>
-    <p>A CSS selector selects the HTML element(s) you want to style.</p>
+    <h1><i class="fas fa-search"></i> Selectores CSS</h1>
+    <p>Un selector CSS, puede seleccionar los elementos HTML que quieres darle estilos.</p>
+
     <div class="selectors">
-        <h2>CSS Selectors</h2>
-        <p>CSS selectors are used to "find" (or select) the HTML elements you want to style.</p>
-        <p>We can divide CSS selectors into five categories:</p>
+        <h2>Selectores CSS</h2>
+        <p>Los selectores CSS se usan para "encontrar" (o seleccionar) los elementos HTML que quieres aplicar estilo.</p>
+        <p>Podemos dividir los selectores CSS en cinco categorías:</p>
+
         <ul>
-            <li>Simple selectors (select elements based on name, id, class)</li>
-            <li>Combinator selectors (select elements based on a specific relationship between them)</li>
-            <li>Pseudo-class selectors (select elements based on a certain state)
-            </li>
-            <li>Pseudo-elements selectors (select and style a part of an element)</li>
-            <li>Attribute selectors (select elements based on an attribute or attribute value)</li>
+            <li>Selectores simples (seleccionan por nombre, id o clase)</li>
+            <li><a href="https://www.w3schools.com/css/css_combinators.asp">Selectores combinadores (según relación entre elementos)</a></li>
+            <li><a href="https://www.w3schools.com/css/css_pseudo_classes.asp">Selectores de pseudo-clase (según un estado concreto)</a></li>
+            <li><a href="https://www.w3schools.com/css/css_pseudo_elements.asp">Selectores de pseudo-elementos (estilizan una parte del elemento)</a></li>
+            <li><a href="https://www.w3schools.com/css/css_attribute_selectors.asp">Selectores de atributo (por atributo o valor del atributo)</a></li>
         </ul>
     </div>
-    <hr>
-    <h2 class="selector">The CSS <span>element</span> Selector</h2>
-    <p>The element selector selects HTML elements based on the element <span>name</span> (body, p, h1, h5, a, div, etc.).</p>
-    <hr>
-    <h2 class="selector">The CSS <span>id</span> Selector</h2>
-    <p>The id selector uses the id attribute of an HTML element to select a specific element.</p>
-    <p>The id of an element is unique within a page, so the id selector is used to select one unique element!</p>
-    <p>To select an element with a specific id, write a hash <span>(#)</span> character, followed by the id of the element.</p>
-    <hr>
-    <h2 class="selector">The CSS <span>class</span> Selector</h2>
-    <p>The class selector selects HTML elements with a specific class attribute.</p>
-    <p>To select elements with a specific class, write a period <span>(.)</span> character, followed by the class name.</p>
+
     <hr>
 
-    <h2 id="universal">The CSS <span>Universal</span> Selector</h2>
-    <p>The universal selector <span>(*)</span> selects all HTML elements on the page.</p>
+    <h2 class="selector">El Selector de <span class="selectors">elemento</span> en CSS</h2>
+    <p>El selector de elemento selecciona elementos HTML basándose en el <span>nombre</span> del elemento (body, p, h1, h5, a, div, etc.).</p>
+
+    <hr>
+
+    <h2 class="selector">El Selector de <span class="selectors">id</span> en CSS</h2>
+    <p>El selector id usa el atributo id de un elemento HTML para seleccionar un elemento específico.</p>
+    <p>El id de un elemento es único en la página, así que se usa para seleccionar un único elemento.</p>
+    <p>Para seleccionar un elemento con un id concreto, escribe el carácter almohadilla <span>(#)</span> seguido del id del elemento.</p>
+
+    <hr>
+
+    <h2 class="selector">El Selector de <span class="selectors">clase</span> en CSS</h2>
+    <p>El selector de clase selecciona elementos HTML que tengan un atributo class específico.</p>
+    <p>Para seleccionar elementos con una clase concreta, escribe un punto <span>(.)</span> seguido del nombre de la clase.</p>
+
+    <hr>
+
+    <h2 id="universal">El Selector <span class="selectors">Universal</span> en CSS</h2>
+    <p>El selector universal <span>(*)</span> selecciona todos los elementos HTML de la página.</p>
 
     <div>
-        <p>Use our <a href="https://www.w3schools.com/cssref/trysel.asp" target="_blank">CSS Selector Tester</a> to demonstrate the different selectors. </p>
+        <p>Usa nuestro <a href="https://www.w3schools.com/cssref/trysel.asp" target="_blank">Probador de Selectores CSS</a> para probar los diferentes selectores.</p>
     </div>
+
     <hr>
 
     <div id="gallery">
         <div>
-            <h3>CSS Syntax</h3>
+            <h3>Sintaxis CSS</h3>
             <img src="./resources/regla_css.jpg" alt="">
         </div>
         <div>
-            <h3>All CSS Simple Selectors</h3>
+            <h3>Todos los Selectores mas Simples de CSS</h3>
             <img src="./resources/selectors.png" alt="">
         </div>
+
+        <div>
+            <h3>Tabla de Selectores mas Simples</h3>
+            <table style="width:100%; border-collapse: collapse; border: 1px solid darkcyan; margin-top: 20px;">
+                <thead>
+                    <tr>
+                        <th style="border: 1px solid darkcyan; padding: 8px;">Selector</th>
+                        <th style="border: 1px solid darkcyan; padding: 8px;">Ejemplo</th>
+                        <th style="border: 1px solid darkcyan; padding: 8px;">Descripción del ejemplo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="border: 1px solid darkcyan; padding: 8px;">\#id</td>
+                        <td style="border: 1px solid darkcyan; padding: 8px;">\#firstname</td>
+                        <td style="border: 1px solid darkcyan; padding: 8px;">Selecciona el elemento con id="firstname"</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid darkcyan; padding: 8px;">.class</td>
+                        <td style="border: 1px solid darkcyan; padding: 8px;">.intro</td>
+                        <td style="border: 1px solid darkcyan; padding: 8px;">Selecciona todos los elementos con class="intro"</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid darkcyan; padding: 8px;">element.class</td>
+                        <td style="border: 1px solid darkcyan; padding: 8px;">p.intro</td>
+                        <td style="border: 1px solid darkcyan; padding: 8px;">Selecciona solo los elementos &lt;p&gt; con class="intro"</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid darkcyan; padding: 8px;">\*</td>
+                        <td style="border: 1px solid darkcyan; padding: 8px;">\*</td>
+                        <td style="border: 1px solid darkcyan; padding: 8px;">Selecciona todos los elementos</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid darkcyan; padding: 8px;">element</td>
+                        <td style="border: 1px solid darkcyan; padding: 8px;">p</td>
+                        <td style="border: 1px solid darkcyan; padding: 8px;">Selecciona todos los elementos &lt;p&gt;</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid darkcyan; padding: 8px;">element, element,..</td>
+                        <td style="border: 1px solid darkcyan; padding: 8px;">div, p</td>
+                        <td style="border: 1px solid darkcyan; padding: 8px;">Selecciona todos los &lt;div&gt; y todos los &lt;p&gt;</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
     </div>
 
 </body>
